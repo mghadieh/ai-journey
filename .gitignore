@@ -3,6 +3,8 @@ comments_report.txt
 __pycache__/
 API_Key.txt
 results.json
+results.txt
+results_2.json
 results_day5.json
 failures.json
 ai-journey/sandbox.py
