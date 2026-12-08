@@ -1,0 +1,8 @@
+.venv/
+comments_report.txt
+__pycache__/
+API_Key.txt
+results.json
+results_day5.json
+failures.json
+ai-journey/sandbox.py

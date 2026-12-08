@@ -1,0 +1,79 @@
+A, Mo, Hi! I'm not sure what you meant by "Mo,0." Could you tell me more about what you need? For example:
+
+- Are you asking about a math problem, perhaps something involving 0?
+- Is "Mo" a name, or part of a word you meant to type?
+- Did you mean to send something else, like a question or a homework problem?
+
+Share a bit more and I'll help.
+A2, Mo, Thanks for sharing this. A score of 0 out of 100 can be discouraging for both the student and the teacher, so let's work out what happened and how to help Mo move forward.
+
+To give you useful support, could you tell me a bit more?
+
+1. **What was the assignment or test?** (quiz, essay, problem set, project, etc.)
+2. **Was the 0 a true score or a placeholder?** Sometimes a missing or ungraded submission is recorded as 0.
+3. **Did Mo submit the work?** If not, was it a missed deadline, a technical issue, or something else?
+4. **What do you need from me?** For example:
+   - Drafting kind, encouraging feedback for Mo
+   - Suggesting a plan to help Mo catch up or retake the work
+   - Writing a note to Mo or their family
+   - Checking whether the 0 should be recorded differently (such as "incomplete" or "excused")
+
+Once I know more, I can help you respond in a way that is honest about the result and supportive of Mo's next steps.
+B, Mo, Mo, you scored 0 out of 100 this time, which is not the result we hoped for, but it gives us a clear starting point, and with continued effort and support, you can build from here.
+C, Mo, Mo, a score of 0 out of 100 is a difficult result, but it shows exactly where to begin, and steady practice with support can lead to real improvement from here.
+
+----------------
+
+A, Ali, Hi Ali! It's nice to meet you. Thanks for sharing your name and age.
+
+What would you like to work on today? I can help with a subject you're studying, a tricky problem, writing or research, or planning your learning goals. Tell me what's on your mind and we'll take it step by step.
+A2, Ali, Thanks for sharing, Ali's score is 25 out of 100. What would you like to do next? I can help with things like:
+
+- **Feedback for Ali:** an encouraging note that names what's going well and gives clear next steps.
+- **Analyzing the result:** if you share the questions or topics where he lost marks, I can help identify patterns and gaps.
+- **A study plan:** a short, manageable plan to build understanding before a retest.
+- **A conversation guide:** tips for talking with Ali or his parents about the score in a supportive way.
+
+A score like this can be a useful starting point, and with the right support, improvement is very achievable.
+B, Ali, Ali, you scored 25 out of 100 on this assessment, and while that result shows there is a lot of ground left to cover, every step of practice from here can help you build a stronger foundation.
+C, Ali, Ali, a score of 25 out of 100 shows there is plenty of room to grow, and with steady practice and support, your next result can be stronger.
+
+----------------
+
+A, Reem, Hi Reem! I'm not sure what you're asking. Your message says "Reem,50," which could mean a few things:
+
+- A name and a score or grade (for example, a test result you'd like help understanding)
+- A question about the number 50, such as a math problem
+- Something else entirely
+
+Could you tell me what you'd like help with? If it's a homework problem or a test, paste the question or the details and I'll walk you through it.
+A2, Reem, Thanks for sharing, Reem's score is 50 out of 100. That's a starting point, and there's plenty of room to grow from here.
+
+To help you best, could you tell me a bit more?
+
+- **What subject or topic was the test on?**
+- **Which questions or sections did Reem find hardest?** Are there patterns, like one topic or question type?
+- **What would you like to do next?** For example, write feedback for Reem, plan a review session, create practice questions, or suggest study strategies.
+
+If you'd like, I can also draft an encouraging note to Reem that recognizes what she did well and sets a clear next step.
+B, Reem, Reem, you earned 50 out of 100, which shows a solid starting point that you can build on with continued practice and effort.
+C, Reem, Reem, a score of 50 out of 100 gives you a solid starting point to build on, and steady practice can help you raise it further.
+
+----------------
+
+A, Zayn, Hi Zayn! It looks like you sent "100." Did you mean to share a score, a goal, or a question? Tell me what you're working on and I'll help you with it.
+A2, Zayn, Congratulations, Zayn! A perfect score of 100 out of 100 is an excellent achievement. It reflects a lot of hard work, careful preparation, and attention to detail.
+
+Is there anything you'd like to do next? For example, we could:
+
+- Review the topics covered on the test
+- Explore more challenging material in the same subject
+- Set some goals for your next assessment
+B, Zayn, Zayn, congratulations on your perfect score of 100 out of 100, which is an outstanding achievement that deserves real pride.
+C, Zayn, Zayn, a perfect score of 100 out of 100 is an outstanding achievement that shows excellent mastery of the material.
+
+----------------
+
+{"name_in_reply": {"A": 4, "A2": 4, "B": 4, "C": 4}}
+{"astrick": {"A": 4, "A2": 1, "B": 4, "C": 4}}
+{"question": {"A": 0, "A2": 0, "B": 4, "C": 4}}
