@@ -162,3 +162,28 @@ def ask_claude(prompt, system=None, max_tokens=500):
         
     return None,None,None, None
 ```
+
+# Agents vs Models:
+An agent is a program that runs a model in a loop. The model reads the goal and what has happened so far, then either answers or requests a tool. My code runs the requested tool and sends the result back. This repeats until the model has enough to answer. The model chooses the steps, and my code does the work and sets the limits.
+
+In other words, the model, decides, my code runs and the results go back. This repeats until the model can asnwer.
+
+# Tool description
+A tool is describe to the model in JSON. It must include the following key words: "name", "description" and "input_schema".
+Example:
+```JSON
+{
+    "name": "get_students_below",
+    "description": "get a list of studnets names who their grades are less than a set limit ",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "limit": {
+                "type": "integer", 
+                "description": "a number between 0 and 100."
+            }
+        },
+        "required": ["limit"]
+    }
+}
+```
