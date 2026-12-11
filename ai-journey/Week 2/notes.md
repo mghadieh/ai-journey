@@ -187,3 +187,5 @@ Example:
     }
 }
 ```
+# Running tools
+The model signals a tool request in two places. The reply's stop_reason is tool_use, which tells my code to run a tool and continue. A block in the reply has type tool_use, which holds the id, name, and input of the request. I check stop_reason first, then go through the blocks.
